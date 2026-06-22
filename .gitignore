@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+.pytest_cache/
+.venv/
+venv/
+env/
+
+# Secrets & credentials
+.env
+client_secret*.json
+token.json
+*.token
+credentials/
+
+# Generated data (keep the dir, ignore contents)
+data/*
+!data/.gitkeep
+
+# OS
+.DS_Store

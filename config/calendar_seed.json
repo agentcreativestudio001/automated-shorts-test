@@ -1,0 +1,16 @@
+{
+  "description": "가이드 표 기반 시드 콘텐츠 달력. `python main.py run` 의 목업 데이터와 별개로, 수동으로 채워둔 기획안입니다.",
+  "timezone": "Asia/Seoul",
+  "upload_days": [0, 2, 4],
+  "upload_hour": 7,
+  "items": [
+    {"date": "2026-06-23", "weekday": "월", "topic": "신혼집 필수템 TOP5", "product": "삼성 비스포크 에어드레서", "category": "의류관리기", "commission": "~3%", "status": "예약됨"},
+    {"date": "2026-06-25", "weekday": "수", "topic": "요리 초보도 되는 자취 밥솥", "product": "쿠쿠 IH 압력밥솥 10인용", "category": "주방가전", "commission": "~3%", "status": "예약됨"},
+    {"date": "2026-06-28", "weekday": "토", "topic": "자는 동안 집안일 끝내는 법", "product": "로보락 S8 로봇청소기", "category": "청소가전", "commission": "~3%", "status": "생성중"},
+    {"date": "2026-07-01", "weekday": "화", "topic": "여름 전기세 아끼는 선풍기", "product": "샤오미 BLDC 스마트 선풍기", "category": "냉방가전", "commission": "~3%", "status": "대기"},
+    {"date": "2026-07-03", "weekday": "목", "topic": "주방 혁명 에어프라이어 비교", "product": "필립스 에어프라이어 XXL", "category": "주방가전", "commission": "~3%", "status": "대기"},
+    {"date": "2026-07-07", "weekday": "월", "topic": "설거지 안 하는 신혼집 루틴", "product": "LG 디오스 식기세척기", "category": "주방가전", "commission": "~3%", "status": "대기"},
+    {"date": "2026-07-10", "weekday": "목", "topic": "집중력 높이는 홈오피스 셋업", "product": "LG 그램 27인치 모니터", "category": "전자기기", "commission": "~3%", "status": "대기"},
+    {"date": "2026-07-14", "weekday": "월", "topic": "무선이어폰 가성비 끝판왕", "product": "삼성 갤럭시 버즈3 Pro", "category": "전자기기", "commission": "~3%", "status": "대기"}
+  ]
+}
